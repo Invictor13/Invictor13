@@ -72,8 +72,7 @@ Também desenvolvo projetos independentes nas áreas de software, automação, p
 |---|---|---|
 | **Assistente Financeiro** | Plataforma para gestão e acompanhamento de ativos da Bolsa de Valores brasileira (B3), com informações e análise de investimentos. | Privado |
 | **Sentinela** | Software de captura e gravação de telas, com recursos de edição de imagens e vídeos. | [GitHub](https://github.com/Invictor13/Software_Sentinela) |
-| **Severino** | Extensão para gestão de chamados do Jira, identificação de mudanças de status e acompanhamento de SLAs ativos. | Em desenvolvimento |
-| **Editor e Compactador de PDF** | Ferramenta para edição, organização e compactação de documentos PDF. | Em desenvolvimento |
+| **Severino** | Extensão para gestão de chamados do Jira, identificação de mudanças de status e acompanhamento de SLAs ativos. | Finalizado-Privado |
 | **Código Guará** | RPG com narrativa adaptativa, inteligência artificial, NPCs sociais e combate tático. | [GitHub](https://github.com/Invictor13/LAB_livro-GENESIS) |
 | **Desk-Admin** | Extensão de produtividade com utilitários para documentos, arquivos, textos e imagens. | [GitHub](https://github.com/Invictor13/extensao_Desk-Admin) |
 
