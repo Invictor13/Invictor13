@@ -5,21 +5,57 @@
 
   **Engenharia de Produção | Engenharia de Software | BI & Analytics**
 
-  Desenvolvimento de soluções tecnológicas, automação de processos e análise de dados.<br>
-  Unindo visão analítica, engenharia e tecnologia para transformar ideias em aplicações práticas.
+  Desenvolvimento de software, automação de processos e análise de dados.<br>
+  Engenharia e tecnologia aplicadas a soluções reais.
 
   [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-ladislau-14402a170/)
   [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Invictor13)
 
 </div>
 
-## 👨‍💻 Sobre Mim
+## 🚀 Produtos publicados
 
-Engenheiro de Produção, pós-graduado em Engenharia de Software e especializado em BI & Analytics. Atualmente, atuo como Analista de Suporte de TI na Unimed Litoral, com experiência em infraestrutura, gestão de incidentes, atendimento ao usuário, monitoramento de serviços e acompanhamento de SLAs.
+| Logo | Produto | Descrição | Distribuição |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Invictor13/extensao_Desk-Admin/main/src/assets/icons/icon128.png" width="44" alt="Desk-Admin"> | **Desk-Admin** | Edição de PDF, compactação de mídia e conversão de arquivos com processamento local. | Chrome Web Store · [GitHub](https://github.com/Invictor13/extensao_Desk-Admin) |
+| <img src="https://raw.githubusercontent.com/Invictor13/Extensao_Conversa_Segura/main/icons/icon128.png" width="44" alt="Tela Privada"> | **Tela Privada** | Proteção visual e privacidade no WhatsApp Web. | [Chrome](https://chromewebstore.google.com/detail/tela-privada/pcaaiadmbhddaialecemcinlocbilkho) · [Edge](https://microsoftedge.microsoft.com/addons/detail/tela-privada/mgnaaflndjbiigpaicibclncajhopedm) · [GitHub](https://github.com/Invictor13/Extensao_Conversa_Segura) |
 
-Também desenvolvo projetos independentes nas áreas de software, automação, produtividade, ferramentas de navegador, jogos e análise de dados, sempre buscando unir engenharia, inovação e necessidade real do usuário.
+## 🔧 Portfólio de projetos
 
-### 🛠️ Competências Técnicas
+| Logo | Projeto | Descrição | Situação |
+| :---: | :--- | :--- | :--- |
+| — | **Severino 3D** | Assistente virtual interativo e central de aplicações de produtividade. | Privado |
+| — | **Sentinela** | Captura de evidências, gravação de tela e edição de imagens e vídeos. | Privado |
+| — | **Guará — Assistente Financeiro** | Gestão de carteira e análise de investimentos na B3. | Privado |
+| <img src="https://raw.githubusercontent.com/Invictor13/Gestao_Prospeccao_Paisagismo_Controle-/main/assets/flora-em-folha.png" width="44" alt="Flora em Folha"> | **Flora em Folha** | Gestão de clientes, custos, orçamentos e propostas para paisagistas. | Em desenvolvimento · [GitHub](https://github.com/Invictor13/Gestao_Prospeccao_Paisagismo_Controle-) |
+| — | **Severino — Jira** | Gestão de chamados, mudanças de status e monitoramento de SLAs. | Finalizado · Privado |
+| — | **Código Guará** | RPG com narrativa adaptativa, inteligência artificial e combate tático. | Privado |
+| <img src="https://raw.githubusercontent.com/Invictor13/Extensao_NewTab-chrome-custom-/main/assets/icons/icon128.png" width="44" alt="New Tab Custom"> | **New Tab Custom** | Personalização da nova guia do navegador. | Distribuição suspensa · [GitHub](https://github.com/Invictor13/Extensao_NewTab-chrome-custom-) |
+
+## 🖼️ Projetos em ação
+
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="60%">
+      <a href="https://raw.githubusercontent.com/Invictor13/extensao_Desk-Admin/main/docs/media/home-light.jpg"><img src="https://raw.githubusercontent.com/Invictor13/extensao_Desk-Admin/main/docs/media/home-light.jpg" height="165" alt="Interface do Desk-Admin"></a><br>
+      <strong>Desk-Admin</strong>
+    </td>
+    <td align="center" valign="middle" width="40%">
+      <a href="https://raw.githubusercontent.com/Invictor13/Extensao_Conversa_Segura/main/assets/store/screenshots/01-painel-popup-controles.png"><img src="https://raw.githubusercontent.com/Invictor13/Extensao_Conversa_Segura/main/assets/store/screenshots/01-painel-popup-controles.png" height="165" alt="Painel do Tela Privada"></a><br>
+      <strong>Tela Privada</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Engenheiro de Produção, pós-graduado em Engenharia de Software e especializado em BI & Analytics. Atuo como Analista de Suporte de TI na Unimed Litoral, com experiência em infraestrutura, gestão de incidentes, atendimento ao usuário, monitoramento de serviços e SLAs.
+
+Desenvolvo projetos independentes de software, automação, produtividade e análise de dados, com foco em eficiência operacional, privacidade e soluções práticas.
+
+## 🛠️ Competências técnicas
 
 <div align="center">
   <table border="0" cellspacing="10" cellpadding="0">
@@ -57,50 +93,20 @@ Também desenvolvo projetos independentes nas áreas de software, automação, p
   </table>
 </div>
 
----
+## 📚 Estudos e repositórios acadêmicos
 
-## 🚀 Produtos Distribuídos
-
-| Produto | Descrição | Distribuição |
-|---|---|---|
-| **Tela Privada** | Extensão de privacidade visual para o WhatsApp Web, com recursos de proteção e controle da exposição de informações na tela. | [Chrome Web Store](https://chromewebstore.google.com/detail/tela-privada/pcaaiadmbhddaialecemcinlocbilkho) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tela-privada/mgnaaflndjbiigpaicibclncajhopedm) · [Código-fonte](https://github.com/Invictor13/Extensao_Conversa_Segura) |
-| **New Tab Custom** | Extensão para personalização da nova guia do Google Chrome. | [Chrome Web Store](https://chromewebstore.google.com/detail/new-tab-custom/mhmbnkiaenkpakapbhikddechnalobaj) · [Código-fonte](https://github.com/Invictor13/Extensao_NewTab-chrome-custom-) |
-
-## 🔧 Produtos em Desenvolvimento
-
-| Projeto | Descrição | Repositório |
-|---|---|---|
-| **Assistente Financeiro** | Plataforma para gestão e acompanhamento de ativos da Bolsa de Valores brasileira (B3), com informações e análise de investimentos. | Privado |
-| **Sentinela** | Software de captura e gravação de telas, com recursos de edição de imagens e vídeos. | [GitHub](https://github.com/Invictor13/Software_Sentinela) |
-| **Severino** | Extensão para gestão de chamados do Jira, identificação de mudanças de status e acompanhamento de SLAs ativos. | Finalizado-Privado |
-| **Código Guará** | RPG com narrativa adaptativa, inteligência artificial, NPCs sociais e combate tático. | [GitHub](https://github.com/Invictor13/LAB_livro-GENESIS) |
-| **Desk-Admin** | Extensão de produtividade com utilitários para documentos, arquivos, textos e imagens. | [GitHub](https://github.com/Invictor13/extensao_Desk-Admin) |
-
-## 📚 Repositórios Escolares
-
-| Repositório | Descrição | Acesso |
-|---|---|---|
-| **Desbravando o GitHub** | Estudos e práticas de versionamento, controle de código e colaboração com GitHub. | [GitHub](https://github.com/Invictor13/Desbravando-o-GitHub) |
-| **Desbravando o Universo BAT** | Estudos e experimentos com arquivos BAT e automação no Windows. | [GitHub](https://github.com/Invictor13/Desbravando-o-Universo-Bat) |
-| **Desbravando Desenvolvimento Web** | Estudos e projetos voltados ao desenvolvimento web. | [GitHub](https://github.com/Invictor13/Desbravando-Desenvolvimento-Web) |
+| Repositório | Descrição |
+| :--- | :--- |
+| **Desbravando o GitHub** | Estudos de versionamento e colaboração (privado). |
+| [**Desbravando o Universo BAT**](https://github.com/Invictor13/Desbravando-o-Universo-Bat) | Automação no Windows. |
+| **Desbravando Desenvolvimento Web** | Estudos e projetos de desenvolvimento web (privado). |
+| [**Desbravando o universo Python**](https://github.com/Invictor13/Desbravando_o_universo_PYTHON) | Estudos e práticas de programação. |
+| [**Desbravando Google Cloud Development**](https://github.com/Invictor13/Desbravando_Google-Cloud-Development) | Estudos de computação em nuvem. |
 
 ---
-
-## 📌 Perfil Profissional
-
-- Engenharia de produção com foco em eficiência operacional e melhoria contínua.
-- Especialização em Engenharia de Software com abordagem prática para entrega de soluções digitais.
-- Expertise em BI, análise de dados e criação de painéis para apoio à decisão.
-- Experiência em suporte de TI com foco em estabilidade, transparência e SLA.
-- Habilidade de transformar processos manuais em soluções automatizadas e escaláveis.
 
 ## 🤝 Contato
 
-Se você quiser conversar sobre projetos, automação, dados, desenvolvimento de software ou oportunidades profissionais, pode me encontrar em:
+[LinkedIn](https://www.linkedin.com/in/victor-ladislau-14402a170/) · [GitHub](https://github.com/Invictor13)
 
-- LinkedIn: [Victor Ladislau Viana](https://www.linkedin.com/in/victor-ladislau-14402a170/)
-- GitHub: [@Invictor13](https://github.com/Invictor13)
-
----
-
-Obrigado pela visita e vamos transformar ideias em soluções reais!
+Obrigado pela visita!
