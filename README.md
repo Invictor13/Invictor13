@@ -16,7 +16,7 @@
 
 | Logo | Produto | Descrição | Distribuição |
 | :---: | :--- | :--- | :--- |
-| <img src="assets/logos/desk-admin.webp" width="48" alt="Logo Desk-Admin" /> | **Desk-Admin** | Edição de PDF, compactação e conversão de arquivos com processamento local. | Chrome Web Store · [GitHub](https://github.com/Invictor13/extensao_Desk-Admin) |
+| <img src="assets/logos/desk-admin.webp" width="48" alt="Logo Desk-Admin" /> | **Desk-Admin** | Edição de PDF, compactação e conversão de arquivos com processamento local. | [Chrome](https://chromewebstore.google.com/detail/desk-admin/gdfddjfjcjmodedcgdbcoiphgiinkaja) · [GitHub](https://github.com/Invictor13/extensao_Desk-Admin) |
 | <img src="assets/logos/tela-privada.webp" width="48" alt="Logo Tela Privada" /> | **Tela Privada** | Proteção visual e privacidade no WhatsApp Web. | [Chrome](https://chromewebstore.google.com/detail/tela-privada/pcaaiadmbhddaialecemcinlocbilkho) · [Edge](https://microsoftedge.microsoft.com/addons/detail/tela-privada/mgnaaflndjbiigpaicibclncajhopedm) · [GitHub](https://github.com/Invictor13/Extensao_Conversa_Segura) |
 
 ## 🔧 Portfólio de projetos
